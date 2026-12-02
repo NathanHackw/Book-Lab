@@ -1,0 +1,85 @@
+Title
+Total Words
+Vocab_size
+Genre
+A Little Irish GIrl
+60939
+ 6814
+Juvenile
+Bonanza-b-A-story-of-the-outside 
+69304
+6915
+Western
+Divine-Comedy-Longfellow-s-Translation-Hell_1001
+41589
+5909
+Classic
+Moby Dick; Or, The Whale
+216455
+17923
+Classic
+The Astronomy of Milton’s Paradise Lost
+86001
+8762
+Non-Fiction
+Pud Pringle Pirate 75936
+63251
+6677
+Juvenile
+My adventures as a german secret agent 
+75931
+60312
+6927
+Historical 
+Incidents on land and water Four years on the Pacific coast being a narrative of the bur__75851
+703
+8104
+Historical 
+Silver-linings
+9538
+2391
+Poetry
+Her-evil-genius-or Within Love’s Call 75930
+82137
+6161
+Historical 
+Shakespeare-s-Sonnets_1041
+20945
+20247
+Poetry
+No-Stop-overs-75913
+5969
+1518
+Action and Adventure
+Pride and prejudice 
+125383
+6885
+Romantic 
+The Republic - Plato
+125134
+7832
+Non-Fiction
+Adventures-of-Huckleberry-Finn_76
+112784
+6627
+Classic
+Communist Manifest- Karl Marx
+
+
+
+
+Non-Fiction
+Labyrinth - Gertrude Diamant
+63071
+5659
+Literary 
+Stories of Cape Cod 75918
+17959
+4317
+Historical
+US- Marines-In-Vietnam
+93161
+7847
+HIstory
+
+
